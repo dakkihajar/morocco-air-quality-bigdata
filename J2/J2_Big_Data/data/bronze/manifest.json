@@ -1,0 +1,137 @@
+{
+  "extrait_le": "2026-12-14T22:34:10.316943+00:00",
+  "periode": [
+    "2024-06-01",
+    "2024-09-30"
+  ],
+  "timezone": "Africa/Casablanca",
+  "licence": "CC BY 4.0 - Open-Meteo.com",
+  "appels": [
+    {
+      "ville": "Tanger",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.7595&longitude=-5.834&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Tanger",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=35.7595&longitude=-5.834&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Oujda",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.6867&longitude=-1.9114&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Oujda",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=34.6867&longitude=-1.9114&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Fes",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0181&longitude=-5.0078&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Fes",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=34.0181&longitude=-5.0078&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Rabat",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.0209&longitude=-6.8416&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Rabat",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=34.0209&longitude=-6.8416&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Beni Mellal",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.3373&longitude=-6.3498&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Beni Mellal",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=32.3373&longitude=-6.3498&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Casablanca",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.5731&longitude=-7.5898&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Casablanca",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=33.5731&longitude=-7.5898&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Marrakech",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.6295&longitude=-7.9811&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Marrakech",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=31.6295&longitude=-7.9811&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Errachidia",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.9314&longitude=-4.4244&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Errachidia",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=31.9314&longitude=-4.4244&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Agadir",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.4278&longitude=-9.5981&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Agadir",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=30.4278&longitude=-9.5981&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Guelmim",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.987&longitude=-10.0574&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Guelmim",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=28.987&longitude=-10.0574&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Laayoune",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.1253&longitude=-13.1625&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Laayoune",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=27.1253&longitude=-13.1625&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Dakhla",
+      "type": "meteo",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.6848&longitude=-15.958&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Cwind_speed_10m&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    },
+    {
+      "ville": "Dakhla",
+      "type": "air",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=23.6848&longitude=-15.958&hourly=pm10%2Cpm2_5%2Cozone%2Cnitrogen_dioxide&start_date=2024-06-01&end_date=2024-09-30&timezone=Africa%2FCasablanca"
+    }
+  ],
+  "volumetrie": {
+    "meteo_lignes": 35136,
+    "air_lignes": 35136,
+    "villes": 12,
+    "heures_par_ville": 2928
+  }
+}
