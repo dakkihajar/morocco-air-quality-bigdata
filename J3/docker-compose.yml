@@ -35,3 +35,19 @@ services:
       timeout: 5s
       retries: 10
 
+  live-producer:
+    build:
+      context: .
+      dockerfile: producer/Dockerfile
+
+    container_name: morocco-air-live-producer
+
+    depends_on:
+      broker:
+        condition: service_healthy
+
+    environment:
+      KAFKA_BOOTSTRAP_SERVERS: broker:19092
+
+    profiles:
+      - producer
