@@ -51,3 +51,31 @@ services:
 
     profiles:
       - producer
+
+  replay-producer:
+    build:
+      context: .
+      dockerfile: producer/Dockerfile
+
+    container_name: morocco-air-replay-producer
+
+    depends_on:
+      broker:
+        condition: service_healthy
+
+    environment:
+      KAFKA_BOOTSTRAP_SERVERS: broker:19092
+
+    volumes:
+      - ../J2/J2_Big_Data/data/bronze:/data/bronze:ro
+
+    command:
+      - python
+      - replay_producer.py
+      - --events-per-second
+      - "10"
+      - --limit
+      - "20"
+
+    profiles:
+      - replay

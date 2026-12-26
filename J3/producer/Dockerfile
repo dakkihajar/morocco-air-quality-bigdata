@@ -12,6 +12,7 @@ RUN python -m pip install \
     -r /app/requirements.txt
 
 COPY producer/live_producer.py /app/live_producer.py
+COPY producer/replay_producer.py /app/replay_producer.py
 COPY config/cities.csv /app/config/cities.csv
 
 CMD ["python", "live_producer.py", "--once"]
