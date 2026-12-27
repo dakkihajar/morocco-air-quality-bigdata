@@ -7,7 +7,7 @@ Ce document définit le format des événements envoyés dans Kafka par :
 - le producteur Open-Meteo en direct ;
 - le simulateur de rejeu des données historiques Bronze.
 
-Les deux producteurs doivent respecter le même format afin que Spark Structured Streaming puisse 
+Les deux producteurs doivent respecter le même format afin que Spark Structured Streaming puisse
 traiter les événements sans dépendre de leur mode d’arrivée.
 
 ## 2. Topics Kafka
@@ -17,10 +17,10 @@ traiter les événements sans dépendre de leur mode d’arrivée.
 | `weather-events` | Mesures météorologiques | 3 | 1 | `city` |
 | `air-quality-events` | Mesures de qualité de l’air | 3 | 1 | `city` |
 
-La clé Kafka est le nom de la ville. Elle garantit que les événements d’une même ville sont 
+La clé Kafka est le nom de la ville. Elle garantit que les événements d’une même ville sont
 envoyés dans la même partition et conservent leur ordre.
 
-Trois partitions offrent un parallélisme suffisant pour le traitement Spark, sans créer trop de 
+Trois partitions offrent un parallélisme suffisant pour le traitement Spark, sans créer trop de
 partitions pour le volume du projet.
 
 Le facteur de réplication est fixé à 1 car l’environnement local utilise un seul broker Kafka.
@@ -58,7 +58,7 @@ Exemple :
 open-meteo:weather:Rabat:2024-06-01T14:00:00+01:00
 ```
 
-Il doit rester identique si le même événement est rejoué plusieurs fois. Cela permettra à la 
+Il doit rester identique si le même événement est rejoué plusieurs fois. Cela permettra à la
 couche J4 d’éviter les doublons.
 
 ## 5. Temps
@@ -187,7 +187,7 @@ Exemple :
 }
 ```
 
-Le producteur ne doit pas inventer ou interpoler une valeur. Le traitement des valeurs manquantes 
+Le producteur ne doit pas inventer ou interpoler une valeur. Le traitement des valeurs manquantes
 appartient à la couche Silver ou au traitement Spark.
 
 ## 9. Responsabilités du producteur
@@ -204,5 +204,5 @@ Le producteur doit :
 - ne pas détecter les alertes ;
 - ne pas interpoler les valeurs manquantes.
 
-Les calculs EAQI, les règles d’alerte et les traitements de qualité seront effectués par Spark 
+Les calculs EAQI, les règles d’alerte et les traitements de qualité seront effectués par Spark
 Structured Streaming au Jalon J4.
