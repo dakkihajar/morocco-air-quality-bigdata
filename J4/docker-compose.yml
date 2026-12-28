@@ -1,0 +1,61 @@
+services:
+  mongodb:
+    image: mongo:8.0-noble
+    hostname: mongodb
+    container_name: morocco-air-mongodb
+
+    ports:
+      - "127.0.0.1:27017:27017"
+
+    volumes:
+      - mongodb-data:/data/db
+
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - "db.adminCommand({ ping: 1 }).ok"
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+  spark-streaming:
+    build:
+      context: ../J4/spark
+      dockerfile: Dockerfile
+    image: morocco-air-spark-j4:latest
+    hostname: spark-streaming
+    container_name: morocco-air-spark
+
+    depends_on:
+      broker:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+
+    environment:
+      KAFKA_BOOTSTRAP_SERVERS: broker:19092
+      HOME: /tmp
+      MONGODB_URI: mongodb://mongodb:27017
+      MONGODB_DATABASE: morocco_air
+
+    volumes:
+      - ../J4/spark:/opt/project:ro
+
+    command:
+      - /opt/spark/bin/spark-submit
+      - --master
+      - local[2]
+      - --conf
+      - spark.jars.ivy=/tmp/.ivy2
+      - --packages
+      - org.apache.spark:spark-sql-kafka-0-10_2.13:4.2.0
+      - --py-files
+      - /opt/project/mongo_heat.py,/opt/project/mongo_combined.py
+      - /opt/project/stream_reader.py
+    profiles:
+      - spark
+volumes:
+  mongodb-data:
