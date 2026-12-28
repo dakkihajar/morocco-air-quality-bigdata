@@ -102,9 +102,9 @@ Arrêter la collecte continue avec `Ctrl + C`.
 Le simulateur lit en lecture seule les fichiers suivants :
 
 ```text
-J2/J2_Big_Data/data/bronze/meteo/
-J2/J2_Big_Data/data/bronze/air/
-```
+J3/data/bronze/meteo/
+J3/data/bronze/air/
+J3/data/bronze/reference/villes.csv```
 
 Le test par défaut rejoue 20 événements à 10 événements par seconde :
 
