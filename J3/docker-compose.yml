@@ -67,8 +67,7 @@ services:
       KAFKA_BOOTSTRAP_SERVERS: broker:19092
 
     volumes:
-      - ../J2/J2_Big_Data/data/bronze:/data/bronze:ro
-
+      - ./data/bronze:/data/bronze:ro
     command:
       - python
       - replay_producer.py
