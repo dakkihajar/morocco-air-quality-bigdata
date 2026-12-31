@@ -8,6 +8,6 @@ Projet Big Data – Surveillance de la qualité de l'air et détection des vague
 - [Rapport du jalon 2](J2/reprise/rapport_j2.pdf).
 - [Résultats et preuves de validation J2](J2/reprise/reports/).
 
-Le dossier `J2/J2_Big_Data/` conserve le prototype initial pandas et les sources
-complémentaires. Pour évaluer et exécuter le pipeline Lakehouse J2, consulter
-`J2/reprise/` : son guide précise les prérequis, les commandes et les limites.
+Le livrable J2 est regroupé dans `J2/reprise/`. Son guide précise les prérequis,
+les commandes et les limites. Seules les entrées nécessaires au traitement sont
+conservées dans `J2/reprise/inputs/`, séparément des résultats Delta générés.

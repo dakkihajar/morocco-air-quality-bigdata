@@ -18,9 +18,9 @@ Lakehouse annoncee dans le rapport J1.
 | [reports/j2_weather_summer_2024.json](reports/j2_weather_summer_2024.json) | Schema Silver et controles meteo ete 2024 |
 | [reports/j2_air_summer_2024.json](reports/j2_air_summer_2024.json) | Schema Silver et controles air ete 2024 |
 
-Les notebooks et les anciens fichiers Parquet dans `../J2_Big_Data/` constituent
-le prototype initial pandas. Les resultats Delta presentes pour J2 sont ceux du
-pipeline de ce dossier, et non les anciens exports Parquet du prototype.
+Le livrable contient uniquement le pipeline PySpark/Delta, ses entrees, le rapport
+et les preuves de validation. Les entrees dans `inputs/` sont des fichiers sources
+a retraiter ; elles ne constituent pas les couches Bronze et Silver Delta finales.
 
 ## Resultats documentes
 
@@ -39,7 +39,7 @@ la meteo de l'ete 2024 recouvre une partie de l'historique meteo J1.
 ## Sources deja presentes dans le depot
 
 - Archive J1 : `../../J1/J1_Big_Data/results_Jalon1.zip`.
-- Lots complementaires J2 : `../J2_Big_Data/data/bronze/` (meteo, air,
+- Lots complementaires J2 : `inputs/` (meteo, air,
   referentiel des villes et manifeste).
 
 Le script utilise ces emplacements du depot. Aucun appel API n'est necessaire pour

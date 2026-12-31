@@ -70,7 +70,7 @@ def prepare(project):
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(payload)
     for rel in ['meteo/meteo_2024_06_09.csv', 'air/air_2024_06_09.csv', 'reference/villes.csv', 'manifest.json']:
-        origin = project / 'J2' / 'J2_Big_Data' / 'data' / 'bronze' / rel
+        origin = project / 'J2' / 'reprise' / 'inputs' / rel
         dest = source_root / 'J2' / rel
         if not dest.exists() or sha256(dest) != sha256(origin):
             dest.parent.mkdir(parents=True, exist_ok=True)
