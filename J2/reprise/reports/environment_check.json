@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-12-31T21:23:50.079505+00:00",
+  "spark": "4.2.0",
+  "delta": "4.5.0",
+  "checks": [
+    "python_workers",
+    "delta_write_read",
+    "merge",
+    "time_travel"
+  ],
+  "test_table_retained": false,
+  "note": "Compte rendu archive ; la table temporaire de test a ete supprimee."
+}

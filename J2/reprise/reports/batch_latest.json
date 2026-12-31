@@ -1,0 +1,935 @@
+{
+  "started_at_utc": "2026-12-31T21:26:21.997456+00:00",
+  "datasets": [
+    {
+      "dataset_id": "j1_weather_2021_2025",
+      "batch_id": "59ecfdc6982ab40933dcb782122a39976dedd695a038bef8b87ac660978e35be",
+      "bronze_rows": 525888,
+      "silver_rows": 525888,
+      "quarantine_rows": 0,
+      "exact_duplicates_removed": 0,
+      "cities": 12,
+      "non_hourly_steps": 0,
+      "status": "PASS",
+      "silver_schema": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "city",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "region_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "temperature_2m",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "apparent_temperature",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "relative_humidity_2m",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "precipitation",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "wind_speed_10m",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "wind_direction_10m",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "surface_pressure",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_file",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_file_sha256",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "dataset_id",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ingested_at_utc",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ingestion_mode",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_timezone",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "city_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "time_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "timestamp_utc",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_region",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_latitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_longitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "query_latitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "query_longitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "date_utc",
+            "type": "date",
+            "nullable": true,
+            "metadata": {}
+          }
+        ]
+      },
+      "coverage": [
+        {
+          "city": "Agadir",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Casablanca",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Dakhla",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Errachidia",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Fes",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Oujda",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Tanger",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Beni Mellal",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Guelmim",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Laayoune",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Marrakech",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Rabat",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        }
+      ],
+      "delta_version": 2
+    },
+    {
+      "dataset_id": "j1_air_recent",
+      "batch_id": "e281436cc9d9fc94579d2a5d2370f9b42a59f80e58b366ce0c852ea30d3c5da7",
+      "bronze_rows": 2304,
+      "silver_rows": 2304,
+      "quarantine_rows": 0,
+      "exact_duplicates_removed": 0,
+      "cities": 12,
+      "non_hourly_steps": 0,
+      "status": "PASS",
+      "silver_schema": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "city",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "region_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "pm2_5",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "pm10",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "carbon_monoxide",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "nitrogen_dioxide",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "sulphur_dioxide",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ozone",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "european_aqi",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "us_aqi",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_file",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_file_sha256",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "dataset_id",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ingested_at_utc",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ingestion_mode",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_timezone",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "city_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "time_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "timestamp_utc",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_region",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_latitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_longitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "query_latitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "query_longitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "date_utc",
+            "type": "date",
+            "nullable": true,
+            "metadata": {}
+          }
+        ]
+      },
+      "coverage": [
+        {
+          "city": "Tanger",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Errachidia",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Oujda",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Agadir",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Fes",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Dakhla",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Casablanca",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Guelmim",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Beni Mellal",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Rabat",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Marrakech",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Laayoune",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        }
+      ],
+      "delta_version": 2
+    },
+    {
+      "dataset_id": "j2_weather_summer_2024",
+      "batch_id": "9a10710f5df87ef87173799d4759619b83e7485b980f36594d86c9fd64942cdd",
+      "bronze_rows": 35136,
+      "silver_rows": 35136,
+      "quarantine_rows": 0,
+      "exact_duplicates_removed": 0,
+      "cities": 12,
+      "non_hourly_steps": 0,
+      "status": "PASS",
+      "silver_schema": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "city",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "temperature_2m",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "relative_humidity_2m",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "apparent_temperature",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "precipitation",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "wind_speed_10m",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_file",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_file_sha256",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "dataset_id",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ingested_at_utc",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ingestion_mode",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_timezone",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "city_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "time_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "timestamp_utc",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_region",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_latitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_longitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "query_latitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "query_longitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "date_utc",
+            "type": "date",
+            "nullable": true,
+            "metadata": {}
+          }
+        ]
+      },
+      "coverage": [
+        {
+          "city": "Agadir",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Casablanca",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Dakhla",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Errachidia",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Fes",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Oujda",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Tanger",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Beni Mellal",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Guelmim",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Laayoune",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Marrakech",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Rabat",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        }
+      ],
+      "delta_version": 2
+    },
+    {
+      "dataset_id": "j2_air_summer_2024",
+      "batch_id": "dd438e796006d3f51954571b7428bfada70a2ac6c535150bdea685ed2255f851",
+      "bronze_rows": 35136,
+      "silver_rows": 35136,
+      "quarantine_rows": 0,
+      "exact_duplicates_removed": 0,
+      "cities": 12,
+      "non_hourly_steps": 0,
+      "status": "PASS",
+      "silver_schema": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "city",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "pm10",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "pm2_5",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ozone",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "nitrogen_dioxide",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_file",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_file_sha256",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "dataset_id",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "batch_id",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ingested_at_utc",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "ingestion_mode",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "source_timezone",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "city_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "time_source",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "timestamp_utc",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_region",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_latitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "reference_longitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "query_latitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "query_longitude",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "date_utc",
+            "type": "date",
+            "nullable": true,
+            "metadata": {}
+          }
+        ]
+      },
+      "coverage": [
+        {
+          "city": "Agadir",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Casablanca",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Dakhla",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Errachidia",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Fes",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Oujda",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Tanger",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Beni Mellal",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Guelmim",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Laayoune",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Marrakech",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Rabat",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        }
+      ],
+      "delta_version": 2
+    }
+  ],
+  "finished_at_utc": "2026-12-31T21:27:22.894753+00:00",
+  "status": "PASS"
+}

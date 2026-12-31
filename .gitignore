@@ -1,0 +1,8 @@
+**/.venv/
+**/__pycache__/
+**/artifacts/
+**/spark-warehouse/
+*.log
+.env
+.env.*
+!.env.example

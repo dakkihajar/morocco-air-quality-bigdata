@@ -1,0 +1,672 @@
+{
+  "archive": "J1/J1_Big_Data/results_Jalon1.zip",
+  "archive_sha256": "d1858b324def79d59669a144045fbd9e138d5647a929ddd266783b9b6569b1e4",
+  "datasets": [
+    {
+      "dataset_id": "j1_weather_2021_2025",
+      "kind": "weather",
+      "source_timezone": "UTC",
+      "start_date": "2021-01-01",
+      "end_date": "2025-12-31",
+      "expected_rows": 525888,
+      "batch_id": "59ecfdc6982ab40933dcb782122a39976dedd695a038bef8b87ac660978e35be",
+      "files": [
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Agadir_weather_2021_2025.csv",
+          "file_name": "Agadir_weather_2021_2025.csv",
+          "sha256": "00406e8d5dd3cd7f7bff1b93ac52502629de236f879cc7e090b4e717c4a2ff12",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Beni Mellal_weather_2021_2025.csv",
+          "file_name": "Beni Mellal_weather_2021_2025.csv",
+          "sha256": "904fdcdbd926c388153108aa0e365d3c155bd772f061c36fc2b836e31cad29c0",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Casablanca_weather_2021_2025.csv",
+          "file_name": "Casablanca_weather_2021_2025.csv",
+          "sha256": "8395831fafc2db65bfaf1b683a940a877d8c75076da350f38f4e670cfd056d7c",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Dakhla_weather_2021_2025.csv",
+          "file_name": "Dakhla_weather_2021_2025.csv",
+          "sha256": "bd55c363079a2db906fbd8aa6e90be4e8b81b43728336364254f950b4618493f",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Errachidia_weather_2021_2025.csv",
+          "file_name": "Errachidia_weather_2021_2025.csv",
+          "sha256": "5b20563677d842c30c3934cdddf2202fece07457dd17dac06ea723eae461deeb",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Fes_weather_2021_2025.csv",
+          "file_name": "Fes_weather_2021_2025.csv",
+          "sha256": "12785cf7b57c34063c91970de1ff0390e089127696d29e4433f7f94e7468c157",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Guelmim_weather_2021_2025.csv",
+          "file_name": "Guelmim_weather_2021_2025.csv",
+          "sha256": "a8ae7cc97ecf1d708858c62cf803c02014718c27d898be1bfb281ed1a1a0a9b3",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Laayoune_weather_2021_2025.csv",
+          "file_name": "Laayoune_weather_2021_2025.csv",
+          "sha256": "5b5ffb80974d082c8bfa1cd8cff1e3bfb6ba3491a91f22e4a8f9aa94715c75d9",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Marrakech_weather_2021_2025.csv",
+          "file_name": "Marrakech_weather_2021_2025.csv",
+          "sha256": "aec25b3fcb3ddb0d3c0fc8b470f67686958d4275ac7026cc1f0ca0ea8594ae48",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Oujda_weather_2021_2025.csv",
+          "file_name": "Oujda_weather_2021_2025.csv",
+          "sha256": "c3513d4433b20314bdc7bcbc6cb24122450bc89eebcb99905a71780e1e5a65d9",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Rabat_weather_2021_2025.csv",
+          "file_name": "Rabat_weather_2021_2025.csv",
+          "sha256": "22ed12af8bc12a254af5e183d3d257c85c8f179e804111e0fc3f9fcf5ca3c8a2",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Tanger_weather_2021_2025.csv",
+          "file_name": "Tanger_weather_2021_2025.csv",
+          "sha256": "93552e0a25517da852b659ac15552b0722629bbee4c941d0388cdb86e6de5160",
+          "rows": 43824,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "temperature_2m",
+            "apparent_temperature",
+            "relative_humidity_2m",
+            "precipitation",
+            "wind_speed_10m",
+            "wind_direction_10m",
+            "surface_pressure"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_id": "j1_air_recent",
+      "kind": "air",
+      "source_timezone": "UTC",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-15",
+      "expected_rows": 2304,
+      "batch_id": "e281436cc9d9fc94579d2a5d2370f9b42a59f80e58b366ce0c852ea30d3c5da7",
+      "files": [
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Agadir_air_quality_recent.csv",
+          "file_name": "Agadir_air_quality_recent.csv",
+          "sha256": "d8f6646fcd03a5caa71154dd95496d03b5bbf4c60ae20f7403aa500c90de2ce6",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Beni Mellal_air_quality_recent.csv",
+          "file_name": "Beni Mellal_air_quality_recent.csv",
+          "sha256": "b9a9c3d256ab2d86a77da5f27027fbccfc64f1cca52dab690948a80d3e9640e9",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Casablanca_air_quality_recent.csv",
+          "file_name": "Casablanca_air_quality_recent.csv",
+          "sha256": "de5a7d039a5c61750d710feb83350d8def5a370ceef3ab3aa3b8e3fe60025855",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Dakhla_air_quality_recent.csv",
+          "file_name": "Dakhla_air_quality_recent.csv",
+          "sha256": "1cb330c708d4eb753747686f012dd71bba9570855dcc7c6648ba6ad8a9cc1dda",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Errachidia_air_quality_recent.csv",
+          "file_name": "Errachidia_air_quality_recent.csv",
+          "sha256": "60945edd75478ec23633546e873fc9a0b0dca2138452b14a0c54d2426b281fa5",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Fes_air_quality_recent.csv",
+          "file_name": "Fes_air_quality_recent.csv",
+          "sha256": "53096045da347a17ca6ab7c368ae9a009ba9b69459216c003314f84da38f3ea6",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Guelmim_air_quality_recent.csv",
+          "file_name": "Guelmim_air_quality_recent.csv",
+          "sha256": "a6bb86eb4d6ab61eae7889e9e9aa9db4e64cbcc1118bb9a920e2815c5d3c21c1",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Laayoune_air_quality_recent.csv",
+          "file_name": "Laayoune_air_quality_recent.csv",
+          "sha256": "91ddd6c00a3c51d375691b77059c0716548af05b4b15a9acde7b68a79273d89e",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Marrakech_air_quality_recent.csv",
+          "file_name": "Marrakech_air_quality_recent.csv",
+          "sha256": "85b386073b2f8c430ac7634516d37f77e1a824385236efedb661c7cd335c6ebb",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Oujda_air_quality_recent.csv",
+          "file_name": "Oujda_air_quality_recent.csv",
+          "sha256": "2b5b271f1ff50002d8644e22cda443a5f4e46e1e528e74bdf3e8c081652aaf2e",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Rabat_air_quality_recent.csv",
+          "file_name": "Rabat_air_quality_recent.csv",
+          "sha256": "94bf8fb53b88e3c3deb276064a7662e58da452dcb9fa4358402aa84717f61f3c",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        },
+        {
+          "path": "J2/reprise/data/sources/J1/J1_OpenMeteo/data/historical/Tanger_air_quality_recent.csv",
+          "file_name": "Tanger_air_quality_recent.csv",
+          "sha256": "10c013a727ce3c5d876ccd330f63382f1fd213057780245fbb2c2f045ce55d47",
+          "rows": 192,
+          "columns": [
+            "region",
+            "city",
+            "time",
+            "pm2_5",
+            "pm10",
+            "carbon_monoxide",
+            "nitrogen_dioxide",
+            "sulphur_dioxide",
+            "ozone",
+            "european_aqi",
+            "us_aqi"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_id": "j2_weather_summer_2024",
+      "kind": "weather",
+      "source_timezone": "Africa/Casablanca",
+      "start_date": "2024-06-01",
+      "end_date": "2024-09-30",
+      "expected_rows": 35136,
+      "batch_id": "9a10710f5df87ef87173799d4759619b83e7485b980f36594d86c9fd64942cdd",
+      "files": [
+        {
+          "path": "J2/reprise/data/sources/J2/meteo/meteo_2024_06_09.csv",
+          "file_name": "meteo_2024_06_09.csv",
+          "sha256": "8b131398c3fa4c3a1111a6dd5edf38f4012d7ce523d63a923527e9d427091bd4",
+          "rows": 35136,
+          "columns": [
+            "time",
+            "city",
+            "temperature_2m",
+            "relative_humidity_2m",
+            "apparent_temperature",
+            "precipitation",
+            "wind_speed_10m"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_id": "j2_air_summer_2024",
+      "kind": "air",
+      "source_timezone": "Africa/Casablanca",
+      "start_date": "2024-06-01",
+      "end_date": "2024-09-30",
+      "expected_rows": 35136,
+      "batch_id": "dd438e796006d3f51954571b7428bfada70a2ac6c535150bdea685ed2255f851",
+      "files": [
+        {
+          "path": "J2/reprise/data/sources/J2/air/air_2024_06_09.csv",
+          "file_name": "air_2024_06_09.csv",
+          "sha256": "f4d8e3cbf811dfbc188914f7023c3e0861b18c1b33ba00a865febeabf2c9a759",
+          "rows": 35136,
+          "columns": [
+            "time",
+            "city",
+            "pm10",
+            "pm2_5",
+            "ozone",
+            "nitrogen_dioxide"
+          ]
+        }
+      ]
+    }
+  ],
+  "raw_json_files_preserved": 24,
+  "city_reference_j1": [
+    {
+      "region": "Tanger-Tetouan-Al Hoceima",
+      "city": "Tanger",
+      "latitude": 35.7595,
+      "longitude": -5.834
+    },
+    {
+      "region": "Oriental",
+      "city": "Oujda",
+      "latitude": 34.6814,
+      "longitude": -1.9086
+    },
+    {
+      "region": "Fes-Meknes",
+      "city": "Fes",
+      "latitude": 34.0331,
+      "longitude": -5.0003
+    },
+    {
+      "region": "Rabat-Sale-Kenitra",
+      "city": "Rabat",
+      "latitude": 34.0209,
+      "longitude": -6.8416
+    },
+    {
+      "region": "Beni Mellal-Khenifra",
+      "city": "Beni Mellal",
+      "latitude": 32.3373,
+      "longitude": -6.3498
+    },
+    {
+      "region": "Casablanca-Settat",
+      "city": "Casablanca",
+      "latitude": 33.5731,
+      "longitude": -7.5898
+    },
+    {
+      "region": "Marrakech-Safi",
+      "city": "Marrakech",
+      "latitude": 31.6295,
+      "longitude": -7.9811
+    },
+    {
+      "region": "Draa-Tafilalet",
+      "city": "Errachidia",
+      "latitude": 31.9314,
+      "longitude": -4.4266
+    },
+    {
+      "region": "Souss-Massa",
+      "city": "Agadir",
+      "latitude": 30.4278,
+      "longitude": -9.5981
+    },
+    {
+      "region": "Guelmim-Oued Noun",
+      "city": "Guelmim",
+      "latitude": 28.987,
+      "longitude": -10.0574
+    },
+    {
+      "region": "Laayoune-Sakia El Hamra",
+      "city": "Laayoune",
+      "latitude": 27.1536,
+      "longitude": -13.2033
+    },
+    {
+      "region": "Dakhla-Oued Ed-Dahab",
+      "city": "Dakhla",
+      "latitude": 23.6848,
+      "longitude": -15.957
+    }
+  ],
+  "query_locations_j2": [
+    {
+      "city": "Tanger",
+      "latitude": "35.7595",
+      "longitude": "-5.834",
+      "region": "Tanger-Tétouan-Al Hoceïma"
+    },
+    {
+      "city": "Oujda",
+      "latitude": "34.6867",
+      "longitude": "-1.9114",
+      "region": "L'Oriental"
+    },
+    {
+      "city": "Fes",
+      "latitude": "34.0181",
+      "longitude": "-5.0078",
+      "region": "Fès-Meknès"
+    },
+    {
+      "city": "Rabat",
+      "latitude": "34.0209",
+      "longitude": "-6.8416",
+      "region": "Rabat-Salé-Kénitra"
+    },
+    {
+      "city": "Beni Mellal",
+      "latitude": "32.3373",
+      "longitude": "-6.3498",
+      "region": "Béni Mellal-Khénifra"
+    },
+    {
+      "city": "Casablanca",
+      "latitude": "33.5731",
+      "longitude": "-7.5898",
+      "region": "Casablanca-Settat"
+    },
+    {
+      "city": "Marrakech",
+      "latitude": "31.6295",
+      "longitude": "-7.9811",
+      "region": "Marrakech-Safi"
+    },
+    {
+      "city": "Errachidia",
+      "latitude": "31.9314",
+      "longitude": "-4.4244",
+      "region": "Drâa-Tafilalet"
+    },
+    {
+      "city": "Agadir",
+      "latitude": "30.4278",
+      "longitude": "-9.5981",
+      "region": "Souss-Massa"
+    },
+    {
+      "city": "Guelmim",
+      "latitude": "28.987",
+      "longitude": "-10.0574",
+      "region": "Guelmim-Oued Noun"
+    },
+    {
+      "city": "Laayoune",
+      "latitude": "27.1253",
+      "longitude": "-13.1625",
+      "region": "Laâyoune-Sakia El Hamra"
+    },
+    {
+      "city": "Dakhla",
+      "latitude": "23.6848",
+      "longitude": "-15.958",
+      "region": "Dakhla-Oued Ed-Dahab"
+    }
+  ]
+}

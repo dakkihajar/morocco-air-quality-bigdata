@@ -1,0 +1,223 @@
+{
+  "dataset_id": "j2_weather_summer_2024",
+  "batch_id": "9a10710f5df87ef87173799d4759619b83e7485b980f36594d86c9fd64942cdd",
+  "bronze_rows": 35136,
+  "silver_rows": 35136,
+  "quarantine_rows": 0,
+  "exact_duplicates_removed": 0,
+  "cities": 12,
+  "non_hourly_steps": 0,
+  "status": "PASS",
+  "silver_schema": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "city",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "temperature_2m",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "relative_humidity_2m",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "apparent_temperature",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "precipitation",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "wind_speed_10m",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "dataset_id",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "batch_id",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ingested_at_utc",
+        "type": "timestamp",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ingestion_mode",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "source_timezone",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "city_source",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "time_source",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "timestamp_utc",
+        "type": "timestamp",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "reference_region",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "reference_latitude",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "reference_longitude",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "query_latitude",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "query_longitude",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "date_utc",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "coverage": [
+    {
+      "city": "Agadir",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Casablanca",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Dakhla",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Errachidia",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Fes",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Oujda",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Tanger",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Beni Mellal",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Guelmim",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Laayoune",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Marrakech",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    },
+    {
+      "city": "Rabat",
+      "rows": 2928,
+      "first_utc": "2024-05-31T23:00:00Z",
+      "last_utc": "2024-09-30T22:00:00Z"
+    }
+  ],
+  "delta_version": 2
+}

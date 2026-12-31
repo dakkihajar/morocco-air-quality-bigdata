@@ -1,0 +1,390 @@
+{
+  "checked_at_utc": "2026-12-31T21:27:35.533210+00:00",
+  "tables": [
+    {
+      "layer": "bronze",
+      "dataset": "j1_air_recent",
+      "latest_version": 2,
+      "same_content": true,
+      "rows": 2304
+    },
+    {
+      "layer": "bronze",
+      "dataset": "j1_weather_2021_2025",
+      "latest_version": 2,
+      "same_content": true,
+      "rows": 525888
+    },
+    {
+      "layer": "bronze",
+      "dataset": "j2_air_summer_2024",
+      "latest_version": 2,
+      "same_content": true,
+      "rows": 35136
+    },
+    {
+      "layer": "bronze",
+      "dataset": "j2_weather_summer_2024",
+      "latest_version": 2,
+      "same_content": true,
+      "rows": 35136
+    },
+    {
+      "layer": "silver",
+      "dataset": "j1_air_recent",
+      "latest_version": 2,
+      "same_content": true,
+      "rows": 2304,
+      "coverage": [
+        {
+          "city": "Tanger",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Errachidia",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Oujda",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Agadir",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Fes",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Dakhla",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Casablanca",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Guelmim",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Beni Mellal",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Rabat",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Marrakech",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        },
+        {
+          "city": "Laayoune",
+          "rows": 192,
+          "first_utc": "2026-12-08T00:00:00Z",
+          "last_utc": "2026-12-15T23:00:00Z"
+        }
+      ]
+    },
+    {
+      "layer": "silver",
+      "dataset": "j1_weather_2021_2025",
+      "latest_version": 2,
+      "same_content": true,
+      "rows": 525888,
+      "coverage": [
+        {
+          "city": "Agadir",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Casablanca",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Dakhla",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Errachidia",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Fes",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Oujda",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Tanger",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Beni Mellal",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Guelmim",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Laayoune",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Marrakech",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        },
+        {
+          "city": "Rabat",
+          "rows": 43824,
+          "first_utc": "2021-01-01T00:00:00Z",
+          "last_utc": "2025-12-31T23:00:00Z"
+        }
+      ]
+    },
+    {
+      "layer": "silver",
+      "dataset": "j2_air_summer_2024",
+      "latest_version": 2,
+      "same_content": true,
+      "rows": 35136,
+      "coverage": [
+        {
+          "city": "Agadir",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Casablanca",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Dakhla",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Errachidia",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Fes",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Oujda",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Tanger",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Beni Mellal",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Guelmim",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Laayoune",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Marrakech",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Rabat",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        }
+      ]
+    },
+    {
+      "layer": "silver",
+      "dataset": "j2_weather_summer_2024",
+      "latest_version": 2,
+      "same_content": true,
+      "rows": 35136,
+      "coverage": [
+        {
+          "city": "Agadir",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Casablanca",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Dakhla",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Errachidia",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Fes",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Oujda",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Tanger",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Beni Mellal",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Guelmim",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Laayoune",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Marrakech",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        },
+        {
+          "city": "Rabat",
+          "rows": 2928,
+          "first_utc": "2024-05-31T23:00:00Z",
+          "last_utc": "2024-09-30T22:00:00Z"
+        }
+      ]
+    },
+    {
+      "layer": "quarantine",
+      "dataset": "j1_air_recent",
+      "latest_version": 0,
+      "same_content": true,
+      "rows": 0,
+      "empty_snapshot_noop": true
+    },
+    {
+      "layer": "quarantine",
+      "dataset": "j1_weather_2021_2025",
+      "latest_version": 0,
+      "same_content": true,
+      "rows": 0,
+      "empty_snapshot_noop": true
+    },
+    {
+      "layer": "quarantine",
+      "dataset": "j2_air_summer_2024",
+      "latest_version": 0,
+      "same_content": true,
+      "rows": 0,
+      "empty_snapshot_noop": true
+    },
+    {
+      "layer": "quarantine",
+      "dataset": "j2_weather_summer_2024",
+      "latest_version": 0,
+      "same_content": true,
+      "rows": 0,
+      "empty_snapshot_noop": true
+    }
+  ],
+  "status": "PASS"
+}
